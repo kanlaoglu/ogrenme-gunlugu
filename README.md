@@ -6,3 +6,4 @@ Bilgisayar Mühendisliğine Giriş dersinde ve çalışırken öğrendiğim konu
 
 | Tarih | Konu | Not dosyası |
 |---|---|---|
+| 13.12.2026 | Bool Cebri ve De Morgan Kuralları | [ders-notlari/bool-cebri.md](ders-notlari/bool-cebri.md) |
